@@ -74,3 +74,4 @@ def div(data:CalculatorInput):
         }
     except ZeroDivisionError as e:
         print("Cannot Divide by zero",e)
+        

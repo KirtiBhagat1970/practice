@@ -11,4 +11,5 @@ env/
 # Environment variables
 .env
 
-task2/
+task1/db.py
+task2/main.py

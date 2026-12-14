@@ -1,11 +1,15 @@
 from fastapi import FastAPI
+<<<<<<< HEAD
 from pydantic import BaseModel, EmailStr
 import mysql.connector
+=======
+>>>>>>> f1dc9746b19d079eecb725212cd848b510aed761
 
 app=FastAPI()
 
 @app.get("/health")
 def health():
+<<<<<<< HEAD
     return {
         "meassage":"I am fine"
     }
@@ -142,3 +146,14 @@ def delete_student(id: int):
         "message": "Student deleted successfully",
         "student_id": id
     }
+=======
+    return{
+        "meassge":"I am fine"
+    }
+    
+@app.post("/record")
+def record():
+    return{
+        "message":"record fetch successfully"
+    }
+>>>>>>> f1dc9746b19d079eecb725212cd848b510aed761
